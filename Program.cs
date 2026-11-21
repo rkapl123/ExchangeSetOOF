@@ -117,7 +117,7 @@ namespace ExchangeSetOOF {
             }
 
             // templateSpec in both internal and external message as prefix -> save as Template
-            if (myOOF.InternalReply.Message.ToUpper().StartsWith(templateSpec) && myOOF.ExternalReply.Message.ToUpper().StartsWith(templateSpec)) {
+            if (myOOF.InternalReply.Message.ToUpper().Contains(templateSpec) && myOOF.ExternalReply.Message.ToUpper().Contains(templateSpec)) {
                 Registry.SetValue(keyName, "OOFtemplateInt", myOOF.InternalReply.Message, RegistryValueKind.String);
                 Registry.SetValue(keyName, "OOFtemplateExt", myOOF.ExternalReply.Message, RegistryValueKind.String);
                 LogMsg("Both internal and external replies start with templateSpec, so messages saved as templates to registry");

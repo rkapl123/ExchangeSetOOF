@@ -14,7 +14,7 @@ the replies are stored in the registry as a template, which is being restored af
 Two language placeholder settings can be configured in the accompanying file ExchangeSetOOF.exe.cfg together for filling the templates with the actual dates:  
 
 Settings in Line
-1. template specification, a string that indicates the following OOF reply body acts as a template if given as a prefix, case insensitive (converted to uppercase in code)  
+1. template specification, a string that - if contained in both internal and external OOF reply - indicates that the OOF replies are templates, case insensitive.  
 2. tab separated array of placeholders and replacements for DateLang1, being replaced using the rules described further below.  
 3. same for DateLang2  
 4. tab separated array of fixed holiday dates to be regarded when going forward for the last day of absence (weekends are also regarded if the holiday dates are not empty. In order to ONLY regard weekends, just fill any value in the holiday dates), in the format day.month  
